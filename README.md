@@ -23,7 +23,7 @@ This repository provides startup scripts that configure Claude Code to use Tenso
 
 ## Prerequisites
 
-1. **Claude Code**: Make sure you have [Claude Code](https://www.anthropic.com/claude-code) installed
+1. **Claude Code**: Make sure you have [Claude Code](https://www.anthropic.com/claude-code) installed :D
 2. **TensorBlock Forge API Key**: Sign up at [forge.tensorblock.co](https://forge.tensorblock.co) and get your API key
 
 ## Setup
